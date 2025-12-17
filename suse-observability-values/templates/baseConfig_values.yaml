@@ -1,0 +1,16 @@
+---
+# Source: suse-observability-values/templates/baseConfig_values.yaml
+global:
+  imageRegistry: "registry.rancher.com"
+
+stackstate:
+  baseUrl: "http://observability.dmurgalabs.com"
+  authentication:
+    adminPassword: "$2a$10$icy27tZr2DmcuHvydwfhFeLMojTtWnRdR/vY9fPAeBgaIIOjafKCi"
+  apiKey:
+    key: "apQMcxRPXbhVCJLRPNgjRZviFLvQbYo0"
+  license:
+    key: "34VLM-H9XCZ-39Z0A"
+---
+# Source: suse-observability-values/templates/baseConfig_values.yaml
+# Your SUSE Observability admin password is: 7rSa4sn2E4Ofh2y1
